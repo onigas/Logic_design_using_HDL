@@ -1,0 +1,275 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Dec  3 13:15:52 2026
+# Process ID: 8888
+# Current directory: C:/Users/konczbalint/Project_04/Project_04.runs/synth_1
+# Command line: vivado.exe -log rgb_controller_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source rgb_controller_top.tcl
+# Log file: C:/Users/konczbalint/Project_04/Project_04.runs/synth_1/rgb_controller_top.vds
+# Journal file: C:/Users/konczbalint/Project_04/Project_04.runs/synth_1\vivado.jou
+# Running On: DESKTOP-ABJ95GL, OS: Windows, CPU Frequency: 1996 MHz, CPU Physical cores: 8, Host memory: 16001 MB
+#-----------------------------------------------------------
+source rgb_controller_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 394.730 ; gain = 75.527
+Command: read_checkpoint -auto_incremental -incremental C:/Users/konczbalint/Project_04/Project_04.srcs/utils_1/imports/synth_1/rgb_controller_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/konczbalint/Project_04/Project_04.srcs/utils_1/imports/synth_1/rgb_controller_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top rgb_controller_top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 11800
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1226.180 ; gain = 409.258
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'rgb_controller_top' [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/rgb_controller_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'btn_debouncer' [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/btn_debouncer.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'btn_debouncer' (0#1) [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/btn_debouncer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'color_preset_rom' [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/color_preset_rom.v:3]
+INFO: [Synth 8-226] default block is never used [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/color_preset_rom.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'color_preset_rom' (0#1) [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/color_preset_rom.v:3]
+INFO: [Synth 8-6157] synthesizing module 'gamma_lut_rom' [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/gamma_lut_rom.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'gamma_lut_rom' (0#1) [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/gamma_lut_rom.v:3]
+INFO: [Synth 8-6157] synthesizing module 'pwm_core_9ch' [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/pwm_core_9ch.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pwm_core_9ch' (0#1) [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/pwm_core_9ch.v:3]
+INFO: [Synth 8-6157] synthesizing module 'seven_seg_driver' [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/seven_seg_driver.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'seven_seg_driver' (0#1) [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/seven_seg_driver.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'rgb_controller_top' (0#1) [C:/Users/konczbalint/Project_04/Project_04.srcs/sources_1/new/rgb_controller_top.v:3]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1329.332 ; gain = 512.410
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.332 ; gain = 512.410
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 1329.332 ; gain = 512.410
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 1329.332 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/konczbalint/Project_04/Project_04.srcs/constrs_1/new/nexys_a7_rgb.xdc]
+Finished Parsing XDC File [C:/Users/konczbalint/Project_04/Project_04.srcs/constrs_1/new/nexys_a7_rgb.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/konczbalint/Project_04/Project_04.srcs/constrs_1/new/nexys_a7_rgb.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/rgb_controller_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/rgb_controller_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1389.070 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1389.070 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1389.070 ; gain = 572.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1389.070 ; gain = 572.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1389.070 ; gain = 572.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:25 ; elapsed = 00:00:30 . Memory (MB): peak = 1389.070 ; gain = 572.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    8 Bit       Adders := 23    
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 6     
+	   2 Input    2 Bit       Adders := 1     
++---Registers : 
+	               16 Bit    Registers := 2     
+	                8 Bit    Registers := 38    
+	                7 Bit    Registers := 1     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 27    
++---Muxes : 
+	   8 Input   72 Bit        Muxes := 1     
+	   2 Input   24 Bit        Muxes := 6     
+	   2 Input   20 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 55    
+	   4 Input    8 Bit        Muxes := 12    
+	   2 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 4     
+	   2 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 43    
+	   3 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:50 ; elapsed = 00:00:55 . Memory (MB): peak = 1389.070 ; gain = 572.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++--------------+------------+---------------+----------------+
+|Module Name   | RTL Object | Depth x Width | Implemented As | 
++--------------+------------+---------------+----------------+
+|gamma_lut_rom | gamma_rom  | 256x8         | LUT            | 
+|gamma_lut_rom | p_0_out    | 256x8         | LUT            | 
+|gamma_lut_rom | p_0_out    | 256x8         | LUT            | 
++--------------+------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:59 ; elapsed = 00:01:04 . Memory (MB): peak = 1389.070 ; gain = 572.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:16 ; elapsed = 00:01:22 . Memory (MB): peak = 1425.832 ; gain = 608.910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:18 ; elapsed = 00:01:23 . Memory (MB): peak = 1432.562 ; gain = 615.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:25 ; elapsed = 00:01:31 . Memory (MB): peak = 1432.562 ; gain = 615.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:25 ; elapsed = 00:01:31 . Memory (MB): peak = 1432.562 ; gain = 615.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:25 ; elapsed = 00:01:31 . Memory (MB): peak = 1432.562 ; gain = 615.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:25 ; elapsed = 00:01:31 . Memory (MB): peak = 1432.562 ; gain = 615.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:25 ; elapsed = 00:01:31 . Memory (MB): peak = 1432.562 ; gain = 615.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:25 ; elapsed = 00:01:31 . Memory (MB): peak = 1432.562 ; gain = 615.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |   142|
+|3     |LUT1   |    18|
+|4     |LUT2   |   244|
+|5     |LUT3   |    79|
+|6     |LUT4   |   295|
+|7     |LUT5   |   181|
+|8     |LUT6   |   890|
+|9     |MUXF7  |    93|
+|10    |MUXF8  |     1|
+|11    |FDRE   |   485|
+|12    |FDSE   |    35|
+|13    |IBUF   |    22|
+|14    |OBUF   |    40|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:25 ; elapsed = 00:01:31 . Memory (MB): peak = 1432.562 ; gain = 615.641
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:11 ; elapsed = 00:01:26 . Memory (MB): peak = 1432.562 ; gain = 555.902
+Synthesis Optimization Complete : Time (s): cpu = 00:01:26 ; elapsed = 00:01:31 . Memory (MB): peak = 1432.562 ; gain = 615.641
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 1444.426 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 236 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1448.062 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: 169f29e8
+INFO: [Common 17-83] Releasing license: Synthesis
+36 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:35 ; elapsed = 00:01:57 . Memory (MB): peak = 1448.062 ; gain = 1022.703
+INFO: [Common 17-1381] The checkpoint 'C:/Users/konczbalint/Project_04/Project_04.runs/synth_1/rgb_controller_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file rgb_controller_top_utilization_synth.rpt -pb rgb_controller_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec  3 13:18:11 2026...

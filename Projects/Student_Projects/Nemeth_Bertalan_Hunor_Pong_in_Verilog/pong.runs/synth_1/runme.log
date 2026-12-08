@@ -1,0 +1,700 @@
+
+*** Running vivado
+    with args -log pong_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source pong_top.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source pong_top.tcl -notrace
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+Command: read_checkpoint -auto_incremental -incremental C:/Users/nbh12/pong/pong.srcs/utils_1/imports/synth_1/pong_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/nbh12/pong/pong.srcs/utils_1/imports/synth_1/pong_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top pong_top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 14728
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 1344.379 ; gain = 406.984
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'pong_top' [C:/Users/nbh12/Desktop/Pong/pong_top.v:4]
+INFO: [Synth 8-6157] synthesizing module 'pong_pixel_clock' [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_pixel_clock.v:3]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_BASE' [C:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:79972]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 8.000000 - type: double 
+	Parameter CLKIN1_PERIOD bound to: 10.000000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 15.625000 - type: double 
+	Parameter CLKOUT0_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT0_PHASE bound to: 0.000000 - type: double 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_BASE' (0#1) [C:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:79972]
+WARNING: [Synth 8-7071] port 'CLKFBOUTB' of module 'MMCME2_BASE' is unconnected for instance 'pixel_clock_mmcm' [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_pixel_clock.v:21]
+WARNING: [Synth 8-7023] instance 'pixel_clock_mmcm' of module 'MMCME2_BASE' has 18 connections declared, but only 17 given [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_pixel_clock.v:21]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [C:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:1082]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [C:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:1082]
+INFO: [Synth 8-6155] done synthesizing module 'pong_pixel_clock' (0#1) [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_pixel_clock.v:3]
+INFO: [Synth 8-6157] synthesizing module 'pong_video_timing' [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_video_timing.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pong_video_timing' (0#1) [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_video_timing.v:3]
+INFO: [Synth 8-6157] synthesizing module 'pong_ps2_keyboard' [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_ps2_keyboard.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'pong_ps2_keyboard' (0#1) [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_ps2_keyboard.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pong_game' [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_game.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pong_game' (0#1) [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_game.v:3]
+INFO: [Synth 8-6157] synthesizing module 'pong_leaderboard' [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_leaderboard.v:1]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "block" is ignored, object 'entries[0]' is not inferred as ram due to incorrect usage [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_leaderboard.v:17]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "block" is ignored, object 'entries[1]' is not inferred as ram due to incorrect usage [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_leaderboard.v:17]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "block" is ignored, object 'entries[2]' is not inferred as ram due to incorrect usage [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_leaderboard.v:17]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "block" is ignored, object 'entries[3]' is not inferred as ram due to incorrect usage [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_leaderboard.v:17]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "block" is ignored, object 'entries[4]' is not inferred as ram due to incorrect usage [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_leaderboard.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'pong_leaderboard' (0#1) [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_leaderboard.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pong_renderer' [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:3]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:181]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:182]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:183]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:184]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:185]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:186]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:187]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:188]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:189]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:190]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:191]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:192]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:193]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:194]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:195]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:196]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:197]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:198]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:199]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:200]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:201]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:202]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:203]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:204]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:205]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:206]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:207]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:208]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:209]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:210]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:211]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:212]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:213]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:214]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:78]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:83]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:88]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:93]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:98]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:103]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:108]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:113]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:144]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:149]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:154]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:159]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:164]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:143]
+INFO: [Synth 8-6155] done synthesizing module 'pong_renderer' (0#1) [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_renderer.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pong_top' (0#1) [C:/Users/nbh12/Desktop/Pong/pong_top.v:4]
+WARNING: [Synth 8-6014] Unused sequential element code_reg was removed.  [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_ps2_keyboard.v:35]
+WARNING: [Synth 8-6014] Unused sequential element save_entry_reg was removed.  [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_ps2_keyboard.v:41]
+WARNING: [Synth 8-6014] Unused sequential element temp_reg was removed.  [C:/Users/nbh12/pong/pong.srcs/sources_1/imports/Pong/pong_leaderboard.v:47]
+WARNING: [Synth 8-6014] Unused sequential element name_clear_reg was removed.  [C:/Users/nbh12/Desktop/Pong/pong_top.v:81]
+WARNING: [Synth 8-7129] Port winner in module pong_renderer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port leaderboard_index[2] in module pong_renderer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port leaderboard_index[1] in module pong_renderer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port leaderboard_index[0] in module pong_renderer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BTNL in module pong_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BTNR in module pong_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1458.262 ; gain = 520.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1458.262 ; gain = 520.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1458.262 ; gain = 520.867
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 1458.262 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc]
+WARNING: [Vivado 12-584] No ports matched 'SW[0]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:13]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:13]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[1]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:14]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:14]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[2]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:15]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:15]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[3]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:16]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:16]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[4]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:17]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:17]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[5]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:18]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:18]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[6]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:19]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:19]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[7]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:20]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:20]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[8]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:21]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:21]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[9]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:22]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:22]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[10]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:23]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:23]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[11]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:24]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:24]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[12]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:25]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:25]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[13]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:26]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:26]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[14]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:27]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:27]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SW[15]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:28]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:28]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED[8]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:39]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:39]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED[9]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:40]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:40]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED[10]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:41]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:41]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED[11]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:42]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:42]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED[12]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:43]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:43]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED[13]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:44]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:44]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED[14]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:45]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:45]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED[15]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:46]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:46]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED16_B'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:49]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:49]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED16_G'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:50]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:50]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED16_R'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:51]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:51]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED17_B'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:52]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:52]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED17_G'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:53]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:53]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'LED17_R'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:54]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:54]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'CA'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:57]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:57]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'CB'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:58]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:58]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'CC'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:59]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:59]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'CD'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:60]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:60]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'CE'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:61]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:61]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'CF'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:62]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:62]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'CG'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:63]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:63]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'DP'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:64]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:64]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'AN[0]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:65]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:65]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'AN[1]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:66]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:66]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'AN[2]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:67]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:67]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'AN[3]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:68]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:68]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'AN[4]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:69]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:69]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'AN[5]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:70]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:70]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'AN[6]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:71]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:71]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'AN[7]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:72]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:72]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'BTNC'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:78]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:78]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'BTNU'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:79]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:79]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'BTND'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:82]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:82]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA[1]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:87]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:87]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA[2]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:88]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:88]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA[3]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:89]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:89]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA[4]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:90]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:90]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA[7]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:91]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:91]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA[8]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:92]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:92]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA[9]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:93]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:93]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA[10]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:94]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:94]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JB[1]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:97]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:97]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JB[2]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:98]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:98]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JB[3]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:99]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:99]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JB[4]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:100]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:100]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JB[7]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:101]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:101]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JB[8]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:102]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:102]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JB[9]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:103]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:103]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JB[10]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:104]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:104]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JC[1]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:107]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:107]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JC[2]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:108]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:108]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JC[3]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:109]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:109]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JC[4]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:110]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:110]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JC[7]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:111]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:111]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JC[8]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:112]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:112]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JC[9]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:113]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:113]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JC[10]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:114]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:114]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JD[1]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:117]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:117]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JD[2]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:118]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:118]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JD[3]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:119]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:119]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JD[4]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:120]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:120]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JD[7]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:121]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:121]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JD[8]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:122]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:122]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JD[9]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:123]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:123]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JD[10]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:124]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:124]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'XA_N[1]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:127]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:127]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'XA_P[1]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:128]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:128]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'XA_N[2]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:129]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:129]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'XA_P[2]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:130]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:130]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'XA_N[3]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:131]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:131]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'XA_P[3]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:132]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:132]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'XA_N[4]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:133]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:133]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'XA_P[4]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:134]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:134]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SD_RESET'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:153]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:153]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SD_CD'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:154]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:154]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SD_SCK'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:155]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:155]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SD_CMD'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:156]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:156]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SD_DAT[0]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:157]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:157]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SD_DAT[1]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:158]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:158]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SD_DAT[2]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:159]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:159]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'SD_DAT[3]'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:160]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:160]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ACL_MISO'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:163]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:163]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ACL_MOSI'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:164]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:164]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ACL_SCLK'. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:165]
+INFO: [Common 17-14] Message 'Vivado 12-584' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:165]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc:165]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/nbh12/pong/pong.srcs/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/pong_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/pong_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Timing 38-2] Deriving generated clocks
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1557.391 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1557.391 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1557.391 ; gain = 619.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1557.391 ; gain = 619.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1557.391 ; gain = 619.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1557.391 ; gain = 619.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 22    
+	   2 Input   26 Bit       Adders := 1     
+	   3 Input   17 Bit       Adders := 4     
+	   2 Input   16 Bit       Adders := 1     
+	   2 Input   12 Bit       Adders := 4     
+	   2 Input   11 Bit       Adders := 4     
+	   2 Input   10 Bit       Adders := 4     
+	   2 Input    9 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 4     
+	   3 Input    4 Bit       Adders := 4     
+	   2 Input    3 Bit       Adders := 9     
++---Registers : 
+	               76 Bit    Registers := 5     
+	               64 Bit    Registers := 2     
+	               32 Bit    Registers := 1     
+	               26 Bit    Registers := 1     
+	               16 Bit    Registers := 1     
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 4     
+	                8 Bit    Registers := 3     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 22    
++---Muxes : 
+	   2 Input   76 Bit        Muxes := 13    
+	   2 Input   64 Bit        Muxes := 10    
+	   3 Input   64 Bit        Muxes := 3     
+	  27 Input   64 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 9     
+	   3 Input   32 Bit        Muxes := 1     
+	   2 Input   26 Bit        Muxes := 5     
+	   2 Input   16 Bit        Muxes := 1     
+	  12 Input   12 Bit        Muxes := 1     
+	   2 Input   11 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 6     
+	   6 Input   10 Bit        Muxes := 1     
+	   5 Input   10 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 11    
+	   3 Input    8 Bit        Muxes := 4     
+	   7 Input    7 Bit        Muxes := 1     
+	  12 Input    7 Bit        Muxes := 1     
+	   8 Input    5 Bit        Muxes := 105   
+	  36 Input    5 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 3     
+	   3 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 8     
+	   8 Input    4 Bit        Muxes := 6     
+	   5 Input    3 Bit        Muxes := 1     
+	   8 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 76    
+	   3 Input    1 Bit        Muxes := 21    
+	  27 Input    1 Bit        Muxes := 1     
+	   5 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port winner in module pong_renderer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port leaderboard_index[2] in module pong_renderer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port leaderboard_index[1] in module pong_renderer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port leaderboard_index[0] in module pong_renderer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BTNL in module pong_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BTNR in module pong_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:36 ; elapsed = 00:00:36 . Memory (MB): peak = 1587.246 ; gain = 649.852
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++--------------+-------------+---------------+----------------+
+|Module Name   | RTL Object  | Depth x Width | Implemented As | 
++--------------+-------------+---------------+----------------+
+|pong_renderer | error_ascii | 32x7          | LUT            | 
+|pong_renderer | error_ascii | 32x7          | LUT            | 
++--------------+-------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:41 ; elapsed = 00:00:41 . Memory (MB): peak = 1587.246 ; gain = 649.852
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:44 ; elapsed = 00:00:44 . Memory (MB): peak = 1587.246 ; gain = 649.852
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:47 ; elapsed = 00:00:48 . Memory (MB): peak = 1602.488 ; gain = 665.094
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:52 ; elapsed = 00:00:52 . Memory (MB): peak = 1617.691 ; gain = 680.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:52 ; elapsed = 00:00:52 . Memory (MB): peak = 1617.691 ; gain = 680.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:52 ; elapsed = 00:00:53 . Memory (MB): peak = 1617.691 ; gain = 680.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:52 ; elapsed = 00:00:53 . Memory (MB): peak = 1617.691 ; gain = 680.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:53 ; elapsed = 00:00:53 . Memory (MB): peak = 1617.691 ; gain = 680.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:53 ; elapsed = 00:00:53 . Memory (MB): peak = 1617.691 ; gain = 680.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |BUFG        |     2|
+|2     |CARRY4      |  1187|
+|3     |LUT1        |   608|
+|4     |LUT2        |  1732|
+|5     |LUT3        |  1451|
+|6     |LUT4        |  1582|
+|7     |LUT5        |  1050|
+|8     |LUT6        |  1554|
+|9     |MMCME2_BASE |     1|
+|10    |MUXF7       |    22|
+|11    |MUXF8       |     2|
+|12    |FDRE        |   667|
+|13    |FDSE        |    19|
+|14    |IBUF        |     4|
+|15    |OBUF        |    23|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:53 ; elapsed = 00:00:53 . Memory (MB): peak = 1617.691 ; gain = 680.297
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:45 ; elapsed = 00:00:51 . Memory (MB): peak = 1617.691 ; gain = 581.168
+Synthesis Optimization Complete : Time (s): cpu = 00:00:53 ; elapsed = 00:00:53 . Memory (MB): peak = 1617.691 ; gain = 680.297
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.095 . Memory (MB): peak = 1617.691 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1212 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1633.527 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+Synth Design complete, checksum: 90909937
+INFO: [Common 17-83] Releasing license: Synthesis
+93 Infos, 126 Warnings, 100 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:58 ; elapsed = 00:01:00 . Memory (MB): peak = 1633.527 ; gain = 1090.879
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+INFO: [Common 17-1381] The checkpoint 'C:/Users/nbh12/pong/pong.runs/synth_1/pong_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file pong_top_utilization_synth.rpt -pb pong_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec  3 13:23:36 2026...
