@@ -12,6 +12,7 @@ Student-submitted FPGA and HDL projects for the Logic Design Using Hardware Desc
 | Lőrincz Kristóf | Nexys A7 Sensor UART — Temperature and Acceleration | [Source](https://github.com/LKristof7/FPGA_Project) | [Lorincz_Kristof_Nexys_Sensor_UART](Lorincz_Kristof_Nexys_Sensor_UART/) | Original project [ZIP](https://github.com/LKristof7/FPGA_Project/blob/86dbfc4da140346d6a7598c891a1643a3e60af36/LorinczKristofMihaly_HOEPVB_nexys_sensor_uart.zip) available at source; Vivado project sources extracted unchanged; submitted PPT; [bitstream](Lorincz_Kristof_Nexys_Sensor_UART/top.bit) extracted unchanged from ZIP |
 | Tamasi Réka Emese | Digital Piano | [Source](https://github.com/reka03/Digital-piano) | [Tamasi_Reka_Emese_Digital_Piano](Tamasi_Reka_Emese_Digital_Piano/) | Original project [ZIP](https://github.com/reka03/Digital-piano/blob/2f59e1fb4e1cb53cff91f36eebba7a84830bc320/Zongora.zip) available at source; Vivado project sources extracted unchanged; PPTX; [bitstream](Tamasi_Reka_Emese_Digital_Piano/zongora_top.bit) extracted unchanged from ZIP |
 | Balogh Boglárka | Project 08 — Hardware VGA Paint System | [Source](https://github.com/bogibalogh/HDL_project) | [Balogh_Boglarka_Hardware_VGA_Paint_System](Balogh_Boglarka_Hardware_VGA_Paint_System/) | Copied: 2/2 original files (complete); PDF presentation; Vivado project archive; bitstream not submitted |
+| Kertész Zoltán Márk | FPGA Piano | [Source](https://github.com/Marquard21/FPGA_Piano) | [Kertesz_Zoltan_Mark_FPGA_Piano](Kertesz_Zoltan_Mark_FPGA_Piano/) | Copied: 80/80 original files (complete); PPTX; bitstream included |
 
 ## Provenance and reuse
 
@@ -19,4 +20,4 @@ Each project is credited to its original author. The archive preserves the origi
 
 ## Archive status
 
-Eight submissions are listed. For the Lőrincz and Tamasi projects, the original ZIP archives remain in the linked source repositories due to the transfer size limit; project files, presentations and bitstreams are available here. Additional student projects may be added.
+Nine submissions are listed. For the Lőrincz and Tamasi projects, the original ZIP archives remain in the linked source repositories due to the transfer size limit; project files, presentations and bitstreams are available here. Additional student projects may be added.
